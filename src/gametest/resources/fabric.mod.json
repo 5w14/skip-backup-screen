@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "skipbackupscreen_gametest",
+  "version": "1.0.0",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "ru.maxthetomas.ikwid.iknowwhatimdoing.test.SkipBackupScreenClientTest"
+    ]
+  },
+  "depends": {
+    "skipbackupscreen": "*"
+  }
+}
